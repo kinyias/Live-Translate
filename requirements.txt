@@ -1,0 +1,6 @@
+google-genai>=3.2.0
+pyaudiowpatch
+numpy
+pillow
+pystray
+pycaw

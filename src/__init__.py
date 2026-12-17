@@ -1,0 +1,1 @@
+"""LiveTranslate application modules."""
